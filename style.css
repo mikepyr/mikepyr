@@ -1,0 +1,92 @@
+/* ── RESET ────────────────────────────────────
+   Browsers apply their own default styles.
+   This wipes them out so you start from zero. */
+*, *::before, *::after {
+  box-sizing: border-box; /* padding doesn't overflow widths */
+  margin: 0;
+  padding: 0;
+}
+
+/* ── BASE (mobile first) ───────────────────── */
+body {
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;         /* 16px on most phones */
+  line-height: 1.6;        /* comfortable reading */
+  color: #1a1a1a;
+  background: #fff;
+  padding: 1rem;            /* breathing room on small screens */
+}
+
+h1 {
+  font-size: 1.8rem;       /* not too big on phones */
+  margin-bottom: 0.5rem;
+}
+
+p {
+  max-width: 65ch;         /* ~65 chars per line — ideal readability */
+  margin-bottom: 1rem;
+}
+
+img {
+  max-width: 100%;         /* images never overflow the screen */
+  height: auto;
+  display: block;
+}
+
+/* ── LARGER SCREENS ────────────────────────
+   @media queries add styles only when the
+   screen is wide enough. Nothing is undone. */
+@media (min-width: 600px) {
+  body { padding: 2rem; }
+  h1   { font-size: 2.5rem; }
+}
+
+@media (min-width: 1024px) {
+  body {
+    max-width: 800px;      /* don't let lines stretch too wide on desktop */
+    margin: 0 auto;       /* center on large monitors */
+  }
+}
+
+header {
+  background: #111;
+  color: #fff;
+  padding: 2rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.8rem 1rem;
+  background: #f0f0f0;
+  border-bottom: 1px solid #ddd;
+}
+
+nav a {
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+section h2 {
+  font-size: 1.3rem;
+  border-bottom: 2px solid #111;
+  padding-bottom: 0.3rem;
+  margin-bottom: 0.8rem;
+}
+
+ul {
+  padding-left: 1.4rem;
+}
+
+footer {
+  border-top: 1px solid #ddd;
+  padding-top: 1rem;
+  font-size: 0.85rem;
+  color: #666;
+}
